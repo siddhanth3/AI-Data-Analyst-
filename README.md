@@ -1,5 +1,11 @@
 # 🧠 AI Data Analyst
 
+![GitHub License](https://img.shields.io/github/license/siddhanth3/AI-Data-Analyst-)
+![Python Version](https://img.shields.io/badge/python-3.9%2B-blue)
+![OpenAI](https://img.shields.io/badge/LLM-GPT--4o-orange)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
+
+
 > **Production-grade, portfolio-defining AI-powered data analyst system.**  
 > Ask questions in plain English — get SQL, charts, and deep insights instantly.
 
@@ -74,8 +80,8 @@ User Query
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-data-analyst
-cd ai-data-analyst
+git clone https://github.com/siddhanth3/AI-Data-Analyst-.git
+cd AI-Data-Analyst-
 pip install -r requirements.txt
 ```
 
@@ -204,3 +210,18 @@ Docs at: http://localhost:8000/docs
 ---
 
 *Built as a portfolio-defining AI engineering project.*
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📧 Contact
+
+**Siddhanth** - [GitHub](https://github.com/siddhanth3)
+
