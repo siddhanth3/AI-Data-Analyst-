@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.log
+data/
+reports/
+vector_store/
+.vscode/
+venv/
+node_modules/
+.DS_Store
